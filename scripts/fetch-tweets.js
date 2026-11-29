@@ -5,8 +5,11 @@ async function run() {
   const bearer = process.env.TWITTER_BEARER_TOKEN;
   const userId = 2996161529;
   const maxTweetCount = 5;
-  
-  
+
+  if (!bearer) {
+    throw new Error("TWITTER_BEARER_TOKEN is not configured");
+  }
+
 /*
   // Get user ID
   let res = await fetch(`https://api.twitter.com/2/users/by/username/${username}`, {
@@ -31,7 +34,14 @@ async function run() {
 
   const data = await res.json();
 
-  // Throw on non-200 status
+  // Quota and rate-limit responses should not fail the scheduled maintenance job.
+  if (res.status === 402 || res.status === 429) {
+    console.warn(
+      `Tweet fetch skipped (Status ${res.status}): ${data.detail || data.title || "API unavailable"}`
+    );
+    return;
+  }
+
   if (!res.ok) {
     throw new Error(
       `Twitter API Error (Status ${res.status}): ${JSON.stringify(data, null, 2)}`
