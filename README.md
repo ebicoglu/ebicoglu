@@ -62,7 +62,7 @@ Write an email to alper.ebicoglu[@]volosoft.com
 <i>Synchronizing from my <a href='https://alperonline.medium.com/'>medium.com</a>...</i> 
 
 <!-- BLOG-POST-LIST:START -->
-- [Can LLMs Say “I Don’t Know”?!](https://medium.com/volosoft/can-llms-say-i-dont-know-b85565d21057?source=rss-2874682636d2------2)
+- [Can LLMs Say “I Don’t Know”?](https://medium.com/volosoft/can-llms-say-i-dont-know-b85565d21057?source=rss-2874682636d2------2)
 - [Generation Got Cheap, Verification Did Not: Where Engineering Value Moved](https://alperonline.medium.com/generation-got-cheap-verification-did-not-where-engineering-value-moved-d0ac95df1db0?source=rss-2874682636d2------2)
 - [Reviews of DevAI Conference Poland From a Speaker’s Eye &lpar;with history and culture&rpar;](https://alperonline.medium.com/reviews-of-devai-conference-2026-from-a-speakers-eye-with-some-history-and-culture-24069f6f3962?source=rss-2874682636d2------2)
 - [A Speaker’s Perspective: WeAreDevelopers World Congress North America 2026 &lpar;Lots Of AI&rpar;](https://alperonline.medium.com/a-speakers-perspective-wearedevelopers-world-congress-north-america-2026-lots-of-ai-f29b25b8b8b9?source=rss-2874682636d2------2)
