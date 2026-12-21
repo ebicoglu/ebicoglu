@@ -62,11 +62,11 @@ Write an email to alper.ebicoglu[@]volosoft.com
 <i>Synchronizing from my <a href='https://alperonline.medium.com/'>medium.com</a>...</i> 
 
 <!-- BLOG-POST-LIST:START -->
+- [Automate Your Daily Work with Claude + Cloudflare and Send the Result To Your Telegram Channel](https://medium.com/abp-community/automate-your-daily-content-workflow-with-claude-cloudflare-and-send-the-result-to-your-telegram-2895270d0714?source=rss-2874682636d2------2)
 - [Why AI Agents Must Stay on the Customer Side](https://alperonline.medium.com/why-ai-agents-must-stay-on-the-customer-side-f6cd29bdb97c?source=rss-2874682636d2------2)
 - [The Future of Jobs 2027: AI Is Changing the Rules of Work](https://alperonline.medium.com/the-future-of-jobs-2027-ai-is-changing-the-rules-of-work-d644de852371?source=rss-2874682636d2------2)
 - [Can LLMs Say “I Don’t Know”?](https://medium.com/volosoft/can-llms-say-i-dont-know-b85565d21057?source=rss-2874682636d2------2)
 - [Generation Got Cheap, Verification Did Not: Where Engineering Value Moved](https://alperonline.medium.com/generation-got-cheap-verification-did-not-where-engineering-value-moved-d0ac95df1db0?source=rss-2874682636d2------2)
-- [Reviews of DevAI Conference Poland From a Speaker’s Eye &lpar;with history and culture&rpar;](https://alperonline.medium.com/reviews-of-devai-conference-2026-from-a-speakers-eye-with-some-history-and-culture-24069f6f3962?source=rss-2874682636d2------2)
 <!-- BLOG-POST-LIST:END -->
 
 
